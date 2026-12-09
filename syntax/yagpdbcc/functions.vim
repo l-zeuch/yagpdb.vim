@@ -18,8 +18,6 @@
 " with this program; if not, write to the Free Software Foundation, Inc.,
 " 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
 
-syn keyword yagFunc abs contained
-syn keyword yagFunc add contained
 syn keyword yagFunc addMessageReactions contained
 syn keyword yagFunc addReactions contained
 syn keyword yagFunc addResponseReactions contained
@@ -39,7 +37,6 @@ syn keyword yagFunc bitwiseXor contained
 syn keyword yagFunc call contained
 syn keyword yagFunc cancelScheduledUniqueCC contained
 syn keyword yagFunc carg contained
-syn keyword yagFunc cbrt contained
 syn keyword yagFunc cbutton contained
 syn keyword yagFunc ccheckbox contained
 syn keyword yagFunc ccheckboxGroup contained
@@ -86,11 +83,8 @@ syn keyword yagFunc deleteResponse contained
 syn keyword yagFunc deleteThread contained
 syn keyword yagFunc deleteTrigger contained
 syn keyword yagFunc dict contained
-syn keyword yagFunc div contained
 syn keyword yagFunc editChannelName contained
 syn keyword yagFunc editChannelTopic contained
-syn keyword yagFunc editComponentMessage contained
-syn keyword yagFunc editComponentMessageNoEscape contained
 syn keyword yagFunc editMessage contained
 syn keyword yagFunc editMessageNoEscape contained
 syn keyword yagFunc editNickname contained
@@ -104,7 +98,6 @@ syn keyword yagFunc exec contained
 syn keyword yagFunc execAdmin contained
 syn keyword yagFunc execCC contained
 syn keyword yagFunc execTemplate contained
-syn keyword yagFunc fdiv contained
 syn keyword yagFunc formatTime contained
 syn keyword yagFunc ge contained
 syn keyword yagFunc getChannel contained
@@ -150,11 +143,8 @@ syn keyword yagFunc le contained
 syn keyword yagFunc len contained
 syn keyword yagFunc loadLocation contained
 syn keyword yagFunc lockThread contained
-syn keyword yagFunc log contained
 syn keyword yagFunc lower contained
 syn keyword yagFunc lt contained
-syn keyword yagFunc mathConst contained
-syn keyword yagFunc max contained
 syn keyword yagFunc memberAbove contained
 syn keyword yagFunc memberAboveRole contained
 syn keyword yagFunc mentionEveryone contained
@@ -162,10 +152,7 @@ syn keyword yagFunc mentionHere contained
 syn keyword yagFunc mentionRole contained
 syn keyword yagFunc mentionRoleID contained
 syn keyword yagFunc mentionRoleName contained
-syn keyword yagFunc min contained
-syn keyword yagFunc mod contained
 syn keyword yagFunc modalBuilder contained
-syn keyword yagFunc mult contained
 syn keyword yagFunc ne contained
 syn keyword yagFunc newDate contained
 syn keyword yagFunc not contained
@@ -180,7 +167,6 @@ syn keyword yagFunc pastNicknames contained
 syn keyword yagFunc pastUsernames contained
 syn keyword yagFunc pinForumPost contained
 syn keyword yagFunc pinMessage contained
-syn keyword yagFunc pow contained
 syn keyword yagFunc print contained
 syn keyword yagFunc printf contained
 syn keyword yagFunc println contained
@@ -199,17 +185,9 @@ syn keyword yagFunc removeRoleID contained
 syn keyword yagFunc removeRoleName contained
 syn keyword yagFunc removeThreadMember contained
 syn keyword yagFunc roleAbove contained
-syn keyword yagFunc round contained
-syn keyword yagFunc roundCeil contained
-syn keyword yagFunc roundEven contained
-syn keyword yagFunc roundFloor contained
 syn keyword yagFunc sanitizeText contained
 syn keyword yagFunc scheduleUniqueCC contained
 syn keyword yagFunc sdict contained
-syn keyword yagFunc sendComponentMessage contained
-syn keyword yagFunc sendComponentMessageNoEscape contained
-syn keyword yagFunc sendComponentMessageNoEscapeRetID contained
-syn keyword yagFunc sendComponentMessageRetID contained
 syn keyword yagFunc sendDM contained
 syn keyword yagFunc sendMessage contained
 syn keyword yagFunc sendMessageNoEscape contained
@@ -231,10 +209,8 @@ syn keyword yagFunc slice contained
 syn keyword yagFunc snowflakeToTime contained
 syn keyword yagFunc sort contained
 syn keyword yagFunc split contained
-syn keyword yagFunc sqrt contained
 syn keyword yagFunc str contained
 syn keyword yagFunc structToSdict contained
-syn keyword yagFunc sub contained
 syn keyword yagFunc takeRole contained
 syn keyword yagFunc takeRoleID contained
 syn keyword yagFunc takeRoleName contained
