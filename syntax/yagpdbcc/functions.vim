@@ -141,6 +141,7 @@ syn keyword yagFunc getRoleID contained
 syn keyword yagFunc getRoleName contained
 syn keyword yagFunc getTargetPermissionsIn contained
 syn keyword yagFunc getThread contained
+syn keyword yagFunc getWarnings contained
 syn keyword yagFunc giveRole contained
 syn keyword yagFunc giveRoleID contained
 syn keyword yagFunc giveRoleName contained

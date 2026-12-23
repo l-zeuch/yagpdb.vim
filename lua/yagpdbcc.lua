@@ -176,6 +176,7 @@ function source:complete(params, callback)
 		{ label = 'getRoleName' },
 		{ label = 'getTargetPermissionsIn' },
 		{ label = 'getThread' },
+		{ label = 'getWarnings' },
 		{ label = 'giveRole' },
 		{ label = 'giveRoleID' },
 		{ label = 'giveRoleName' },
